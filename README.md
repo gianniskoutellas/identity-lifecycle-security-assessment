@@ -6,7 +6,7 @@
 
 ## Executive summary
 
-This retrospective case study examines identity lifecycle and access governance observations relating to a former university student account and the associated Microsoft Entra environment. The student SSO account was reportedly deactivated at formal degree award in June 2026. A later SSO login attempt returned an account-not-found response. A Microsoft Entra portal screenshot supplied on 24 December 2026 displayed the associated directory account as enabled. The assessment does not establish the university's identity architecture or root cause.
+This retrospective case study examines a reported difference between student-facing SSO access and continued university webmail access after formal degree conferral, alongside the associated Microsoft Entra identity state. The student SSO account was reportedly deactivated in June 2026. A later SSO login attempt returned an account-not-found response, while the account holder reported that university webmail continued to accept the same credentials and remained functional. A Microsoft Entra portal screenshot supplied on 24 December 2026 displayed the associated directory account as enabled. The assessment does not establish the university's identity architecture, service dependencies or root cause.
 
 ## Authoritative tenant inventory
 
@@ -16,11 +16,11 @@ The sole inventory snapshot used is UNI-023, transcribed from the 24 December 20
 
 The project reconstructs the reported chronology, reviews supplied read-only Entra portal screenshots, records evidence provenance and limitations, assesses IAM control objectives, identifies conditional risk scenarios and maps relevant themes to NIST, NIS2 and GDPR.
 
-The academic requirements for the MSc were completed and the thesis grade and completion document were received in February 2026. The formal degree award took place in June 2026. The university requested return of the student ID and deactivated the student SSO account at that time. A later SSO account-not-found response is documented as a separate subsequent observation.
+The academic requirements for the MSc were completed and the thesis grade and completion document were received in February 2026. The formal degree award took place in June 2026. The university requested return of the student ID and deactivated the student SSO account at that time. A later SSO account-not-found response and continued webmail access are documented as separate service outcomes.
 
 ## Principal observations
 
-- The student SSO account was reportedly deactivated at formal degree award. A later SSO login attempt returned an account-not-found response while a later Entra screenshot displayed the associated account as enabled.
+- The student SSO account was reportedly deactivated at formal degree award. A later SSO login attempt returned an account-not-found response, while the account holder reported continued access to university webmail using the same credentials. A later Entra screenshot displayed the associated directory account as enabled. The cause of the different service outcomes is unknown.
 - A later account profile screenshot displayed an enabled Member account with no listed group memberships, application assignments or assigned Entra directory roles.
 - The inspected PIM views displayed no active or eligible Entra role assignments. A licensing notice limits what can be concluded from those views.
 - The Microsoft Entra Properties page showed the **“Access management for Azure resources” setting as No**. Microsoft documents this as a per-user Global Administrator elevation switch: setting it to No removes the User Access Administrator assignment created through that switch. The selected Azure subscription view displayed no visible subscriptions and returned no role assignments for the selected subscription. These observations do not enumerate other direct, inherited or separately assigned Azure RBAC permissions.
