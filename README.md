@@ -48,6 +48,8 @@ The academic requirements for the MSc were completed and the thesis grade and co
 
 These are analytical capabilities demonstrated through independent educational work. They are not claims of professional implementation, audit, penetration-testing or regulatory-compliance experience.
 
+This is a documentation-only case study. It does not contain a software application or automated test suite.
+
 ## Scope and limitations
 
 The inspection was self-initiated and was not authorised, commissioned or endorsed by the university. The supplied portal review was read-only. No settings were changed and no further interaction with the original environment is planned.
