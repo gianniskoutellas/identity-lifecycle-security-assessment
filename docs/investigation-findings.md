@@ -4,7 +4,7 @@ This document contains the technical analysis. Individual observations and their
 
 ## 1. Post-graduation access
 
-The account holder reported receiving the degree in June 2026. Approximately one month later, the university SSO portal returned an account-not-found response. Webmail continued accepting the same credentials. A later Entra portal screenshot showed the associated directory account as enabled.
+The account holder completed the MSc academic requirements and received the thesis grade and an MSc completion document in February 2026. The formal degree award took place in June 2026, when the university requested return of the student ID and deactivated the student SSO account. Approximately one month after formal degree conferral, a later SSO login attempt returned an account-not-found response. The June administrative action and the later portal response are separate events. Webmail continued accepting the same credentials. A later Entra portal screenshot showed the associated directory account as enabled.
 
 An earlier handoff separately reports successful POP3 authentication after the SSO failure. The raw transcript is unavailable. This is therefore a handoff-reported result, not an independently reproduced test.
 
@@ -18,7 +18,7 @@ The supplied account profile screenshot displayed an enabled Member account with
 
 The inspected PIM My roles views showed no active or eligible Entra role assignments. No administrative units or Azure subscriptions were visible. The Azure role-assignment view returned no assignments for the selected subscription.
 
-The tenant Properties page separately displayed a statement that the account holder could manage access to Azure subscriptions and management groups (UNI-031). Its meaning and effective scope could not be reconciled with the other portal views.
+The tenant Properties page showed the “Access management for Azure resources” setting as disabled (UNI-031). This is a limited setting observation. It does not enumerate every Azure RBAC assignment or exclude other permission paths.
 
 **Interpretation:** The inspected views did not show the listed role assignments. They do not establish the complete effective permission set or prove Global Administrator, Owner, User Access Administrator or unrestricted Azure access.
 
@@ -72,7 +72,7 @@ The Recommendations page denied access. Cross-tenant access settings were inacce
 
 ## 6. Application inventory
 
-An inventory entry named “PowerBI to Word” referenced the UpSlide website and showed a creation date of 16 February 2021. Ownership, publisher verification, API permissions, consent grants, credentials, assignments, sign-in activity and current business use were not assessed.
+A third-party document-integration application entry was visible in the inventory. Its ownership, permissions, consent grants, credentials, assignments, sign-in activity and current business use were not assessed. Nonessential application and vendor identifiers are omitted from this public report.
 
 The entry identifies an application governance question. It is not evidence of misconfiguration.
 
