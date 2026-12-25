@@ -1,25 +1,35 @@
-# Identity Lifecycle Observation Diagram
+# Post-Graduation Identity Lifecycle and Cloud Discovery
 
-This diagram presents the reported post-graduation sequence and the later Entra account-state observation. It separates service outcomes from the unknown identity architecture. Dashed relationships are possible explanations, not confirmed infrastructure.
+This diagram presents the account holder's reported sequence and the later read-only Microsoft portal observations. It distinguishes reported events from screenshot observations and does not assume a particular identity architecture.
 
 ```mermaid
 flowchart TD
-    A["MSc academic requirements completed; completion document received (Feb 2026)"] --> A2["Formal degree award; student ID returned and student SSO deactivated (Jun 2026)"]
-    A2 --> B["Later SSO login returns account-not-found (about one month after conferral)"]
-    B --> C["User reports continued university webmail access with same credentials"]
-    A2 --> E["Later read-only Entra portal review (Dec 2026)"]
-    E --> F["Entra account displayed as enabled"]
-    C --> G["Cross-service deprovisioning discrepancy"]
-    B --> G
-    F --> G
-    G -. "Identity source, policy and service integration unknown" .-> H["Possible incomplete or service-specific deprovisioning"]
-    H --> I["Root cause and formal control failure not established"]
+    A["MSc thesis presented and academic requirements completed (Feb 2026)"]
+    B["Formal degree award; student ID returned (Jun 2026)"]
+    C["Student SSO deactivated a few days later"]
+    D["University webmail remains accessible using same credentials (reported)"]
+    E["University email used to register for student benefits (reported)"]
+    F["Azure portal sign-in attempted using university email credentials"]
+    G["Accessible Microsoft cloud environment associated with university tenant discovered (reported)"]
+    H["Limited read-only review of available portal views"]
+    I["Account, roles, Azure access, tenant, device and application observations documented"]
+    J["IAM control and conditional risk assessment"]
+    K["Identity architecture, service dependencies and root cause remain unknown"]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J
+    D --> K
+    G --> K
 ```
 
 ## Interpretation
 
-- The later Entra account status is based on a supplied read-only portal screenshot showing the account as enabled. The Microsoft Entra Properties page showed the “Access management for Azure resources” setting as No.
-- The SSO account-not-found response and continued webmail access are separate reported service outcomes. The webmail observation is based on user recollection and is not independently verified by retained session logs or original screenshots.
-- These observations support a question about service-specific identity lifecycle dependencies. They do not establish the university's formal retention requirements, internal identity architecture or root cause.
-- An enabled Entra account does not establish access to Azure subscriptions or resources. The access-management setting was displayed as No. Microsoft documents this as disabling the specific per-user Global Administrator elevation path that assigns User Access Administrator at root scope; it does not exclude other direct, inherited or separately assigned Azure RBAC permissions.
-- No further authentication attempts against the original environment are part of this project.
+- February 2026 academic completion and June 2026 formal degree award are separate events.
+- The university reportedly deactivated the student SSO account a few days after the June award and return of the student ID.
+- Continued webmail access and student-benefit registrations are user-reported outcomes. They do not establish the applicable university retention policy or the terms of external benefit providers.
+- The Azure portal discovery is the transition from the post-graduation identity question to the cloud access-governance investigation.
+- The subsequent Microsoft portal observations are limited to the views available to the account holder during a read-only review.
+- Azure portal access does not establish access to Azure subscriptions, resources or administrative functions.
+- The account's apparently limited visible privileges do not establish the privilege posture of the entire tenant.
+- The Microsoft Entra Properties page showed the “Access management for Azure resources” setting as No. Microsoft documents this as disabling the specific per-user Global Administrator elevation path that assigns User Access Administrator at Azure RBAC root scope. It does not exclude other direct, inherited or separately assigned Azure RBAC permissions.
+- The identity architecture, service dependencies, formal retention requirements and cause of the observed access outcomes remain unknown.
+- No further authentication attempts or interaction with the original environment are part of this project.
