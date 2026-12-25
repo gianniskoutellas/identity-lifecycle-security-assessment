@@ -2,49 +2,47 @@
 
 ## Purpose and limits
 
-This document maps selected observations to relevant control and legal references. It is not a compliance assessment or legal opinion.
+This document identifies thematic relationships between the investigation and selected cybersecurity standards and legal provisions. It is not a compliance assessment or legal opinion.
 
-A thematic relationship does not establish that a control was implemented or failed. The project does not determine whether the university or a particular service is within NIS2 scope, nor does it assess the applicability of specific GDPR duties to a defined processing activity.
+The case concerns post-graduation identity lifecycle, service-specific access and observations from a limited review of a university-associated Microsoft cloud environment. A thematic relationship does not establish that a control was implemented or failed. The project does not determine whether the university or a particular service is within NIS2 scope, nor does it assess the applicability of specific GDPR duties to a defined processing activity.
 
 ## NIST Cybersecurity Framework 2.0
 
 | CSF 2.0 category | Case relevance |
 |---|---|
-| ID.AM, Asset Management | Tenant device and application inventory observations: UNI-023 and UNI-029. |
-| PR.AA, Identity Management, Authentication and Access Control | Account state, role visibility and user settings: UNI-019 to UNI-022, UNI-027 and UNI-028. |
-| DE.CM, Continuous Monitoring | Relevant to the types of identity and service logs that would support reconstruction. Their absence from this portfolio does not establish an organisational monitoring gap. |
-| GV.PO, Policy | Relevant to leaver processes and self-service governance. No institutional policy was supplied. |
+| ID.AM, Asset Management | The tenant device and application inventory observations may inform asset governance review: UNI-023 and UNI-029. |
+| PR.AA, Identity Management, Authentication and Access Control | The post-graduation access sequence, account state, role visibility and user settings are relevant to identity and access governance: UNI-019 to UNI-022 and UNI-027 to UNI-035. |
+| DE.CM, Continuous Monitoring | Identity, authentication and service logs would help reconstruct service access and account lifecycle events. Their absence from this portfolio does not establish an organisational monitoring gap. |
+| GV.PO, Policy | Relevant to student leaver procedures, service retention and self-service governance. No institutional policy was supplied. |
 | GV.RR, Roles, Responsibilities and Authorities | Relevant to ownership of identity services, groups and applications. Ownership was not established. |
 
 CSF categories organise the discussion. They are not a certification or maturity rating.
 
 ## NIST SP 800-53 Rev. 5
 
-The following controls are useful reference points. The current NIST catalogue is SP 800-53 Release 5.2.0 (published 27 August 2025). They are not asserted as a selected baseline for the university. The listed control identifiers and their current statements should be checked against the NIST Cybersecurity and Privacy Reference Tool when the work is reused.
+The following controls are useful reference points. They are not asserted as a selected baseline for the university. The current NIST publication and applicable control enhancements should be consulted when the work is reused.
 
-| Control | Relevance |
+| Control | Relevance to this case |
 |---|---|
-| AC-2, Account Management | Provisioning, modification, disabling and removal of accounts. |
+| AC-2, Account Management | Provisioning, modification, disabling and removal of accounts, including the coordination of account lifecycle across services. |
 | AC-3, Access Enforcement | Enforcement of approved access decisions. |
 | AC-6, Least Privilege | Limiting access to the minimum necessary functions and resources. |
-| IA-2, Identification and Authentication | Authentication of organisational users. |
+| IA-2, Identification and Authentication | Authentication of organisational users and the distinction between service authentication outcomes. |
 | IA-5, Authenticator Management | Management of authenticators and credentials. |
-| AU-2, Event Logging | Defining events for which logging is required. |
+| AU-2, Event Logging | Defining events for which logging is required and supporting reconstruction of identity and service access events. |
 | CM-8, System Component Inventory | Maintaining system component inventories. |
 | PS-4, Personnel Termination | Primarily addresses personnel termination in an employment context. It is not directly mapped to the end of student status in this case. |
 | SA-9, External System Services | Defining and monitoring security requirements for external services, where applicable. |
-
-The cited control identifiers should be read with their control statements and applicable enhancements in the NIST publication. This project does not assess control implementation.
 
 ### Case-to-control crosswalk
 
 | Case topic | Relevant NIST SP 800-53 controls | Evidence references | Interpretation boundary |
 |---|---|---|---|
-| Student identity lifecycle and service access | AC-2, IA-2 | UNI-019, UNI-032, UNI-033 | The reported difference between SSO rejection and continued webmail access does not establish the applicable retention rule, identity architecture or a failed lifecycle process. |
-| Role visibility and Azure RBAC review limitations | AC-2, AC-3, AC-6 | UNI-019 to UNI-022, UNI-031 | Microsoft documents this switch as a per-user Global Administrator elevation path: setting it to Yes assigns User Access Administrator at Azure RBAC root scope (/), while setting it to No removes that elevation assignment. The supplied screenshot showed No. This does not exclude other direct, inherited or separately assigned Azure RBAC permissions. |
-| Device inventory and lifecycle | CM-8, AC-2 | UNI-023 | The latest snapshot's device labels require context; they do not establish compromise or control failure. |
+| Post-graduation identity lifecycle and service access | AC-2, IA-2, IA-5 | UNI-032 to UNI-035 | The reported SSO deactivation, continued webmail access and student-benefit registrations do not establish the applicable retention rules, identity architecture or a failed lifecycle process. |
+| Account roles, directory visibility and Azure RBAC review | AC-2, AC-3, AC-6 | UNI-019 to UNI-022, UNI-031 | Portal observations are limited to the account and views inspected. They do not enumerate every permission source or Azure scope. |
+| Device inventory and lifecycle | CM-8, AC-2 | UNI-023 | The point-in-time device labels require definitions and context; they do not establish compromise or control failure. |
 | Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
-| Identity event reconstruction | AU-2 | Evidence limitations across the register | Missing source logs from this portfolio are an evidence limitation, not proof that institutional logging is absent. |
+| Identity event reconstruction | AU-2 | UNI-032 to UNI-035 and evidence limitations across the register | Missing source logs from this portfolio are an evidence limitation, not proof that institutional logging is absent. |
 | User self-service settings | AC-2, AC-6 | UNI-027 | Displayed settings do not establish effective behaviour, policy precedence or absence of compensating controls. |
 
 The crosswalk identifies analytical relevance only. It is not a control test, implementation statement or compliance result.
@@ -56,7 +54,7 @@ Article 21(2) is relevant at a thematic level:
 - **Article 21(2)(f):** policies and procedures to assess the effectiveness of cybersecurity risk-management measures.
 - **Article 21(2)(i):** human resources security, access control policies and asset management.
 
-The reported post-graduation SSO and webmail access outcomes relate thematically to access control and identity lifecycle governance. The human-resources security element is not treated as a direct finding from the end of student status. Device and application inventory observations relate to asset management. The available evidence is insufficient to evaluate the institution's measures.
+The reported post-graduation SSO and webmail access outcomes relate thematically to access control and identity lifecycle governance. The student-benefit registration context raises a separate question about how institutional email addresses are treated by external services; it does not establish a NIS2 issue. The human-resources security element is not treated as a direct finding from the end of student status. Device and application inventory observations relate to asset management. The available evidence is insufficient to evaluate the institution's measures.
 
 Greek Law 5160/2024 transposes NIS2 into Greek law. The project does not establish whether the university is an essential or important entity, whether a particular service is in scope or whether any legal duty was breached.
 
