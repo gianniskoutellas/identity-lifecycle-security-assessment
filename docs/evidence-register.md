@@ -39,6 +39,7 @@ The repository does not contain the original screenshots or tenant exports. The 
 | ID | Area | Observation | Classification | Provenance / verification | Evidential limitation |
 |---|---|---|---|---|---|
 | UNI-032 | Identity lifecycle chronology | The account holder completed the MSc academic requirements and received the thesis grade and an MSc completion document in February 2026. The formal degree award took place in June 2026, when the university requested return of the student ID and deactivated the student SSO account. Approximately one month after formal degree conferral, a later login attempt to the university SSO portal returned an account-not-found message. The administrative action in June and the later portal response are separate events. | Recorded Observation | User recollection supplied 25 Dec 2026 | Exact dates, the portal response capture and the university's internal account status record are unavailable. The response does not prove that the identity was purged from every university service. |
+| UNI-033 | Webmail access after SSO deactivation | After the SSO login failure, the account holder continued to access university webmail using the same credentials. The account holder reported that webmail remained functional for reading messages, opening attachments, sending and receiving mail. | Recorded Observation | User recollection supplied 25 Dec 2026 | No raw login/session logs or original webmail screenshots are included. The observation does not identify the identity store or authentication mechanism used by webmail, establish the university's retention policy or prove a control failure. |
 
 ## 5. Evidence handling and limitations
 
@@ -51,4 +52,4 @@ The repository does not contain the original screenshots or tenant exports. The 
 
 ## 6. Register status
 
-This register is limited to identity lifecycle, Microsoft Entra account and tenant observations, privileged access visibility, device governance, application inventory and relevant tenant configuration. 
+This register covers identity lifecycle and service-access observations, Microsoft Entra account and tenant observations, privileged access visibility, device governance, application inventory and relevant tenant configuration. UNI-033 preserves only the high-level reported webmail access outcome; detailed mail-service investigation records and technical configuration are excluded. 
