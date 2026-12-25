@@ -2,59 +2,52 @@
 
 ## Assessment basis
 
-This assessment considers the observations in the [Evidence Register](evidence-register.md) and the technical analysis in [Case Study Report](case-study-report.md). It is not a formal audit or compliance rating.
+This assessment evaluates selected identity and access management control objectives against the observations in the [Evidence Register](evidence-register.md). It is not a formal audit, compliance assessment or institutional maturity rating.
 
-The inspection was self-initiated and was not institutionally authorised. The supplied Entra review was read-only. The original environment is not an active testing target.
+The investigation was self-initiated and was not institutionally authorised. The Microsoft portal review was read-only. The original environment is not an active testing target.
 
 ### Assessment labels
 
-- **Observed:** A relevant state or response appears in the available evidence.
-- **Partially evidenced:** Some evidence exists, but it does not establish control design or operation.
+- **Partially evidenced:** Relevant observations exist, but they do not establish control design or operation.
 - **Not assessed:** The available material does not support a judgment.
 - **Not established:** A suspected weakness has not been demonstrated.
 
-These labels describe the evidence in this case, not the institution's overall control maturity. **Observed** means that a source reports or displays the item; it does not mean the original test was independently reproduced. Provenance and source limitations remain controlling.
-
-The assessment evaluates control objectives, not the institution as a whole. A partially evidenced objective is not automatically a failed control. A not-assessed objective is not evidence that the control is absent.
+These labels describe the evidence available for this case, not the institution's overall control maturity. A partially evidenced objective is not automatically a failed control. A not-assessed objective is not evidence that a control is absent.
 
 ## Control assessment
 
 | ID | Control objective | Evidence | Assessment | Evidence needed for a stronger conclusion |
 |---|---|---|---|---|
-| IAM-01 | Coordinate leaver deprovisioning across connected services. | UNI-019, UNI-032, UNI-033 | **Partially evidenced.** SSO reportedly rejected the account while the account holder reported continued access to university webmail using the same credentials. A later Entra screenshot displayed the associated account as enabled. The cause, service dependencies and formal retention requirements are unknown. | Approved leaver policy, identity-source map, service-specific deprovisioning records for SSO and webmail, and relevant existing authentication logs. |
-| IAM-03 | Limit directory visibility and administrative capability to approved need. | UNI-019 to UNI-022, UNI-031 | **Not established.** Inventory visibility was reported. The account's Assigned roles page displayed no Entra directory roles; the Azure access-management setting was displayed as No. Microsoft documents the disabled setting as removing the User Access Administrator assignment created through that per-user Global Administrator elevation switch. These views do not establish all other effective permissions or every Azure RBAC scope. | Authoritative directory role, delegated permission, group-derived access, application permission and Azure RBAC records at relevant scopes. |
-| IAM-04 | Maintain accurate device ownership and lifecycle records. | UNI-023 | **Partially evidenced.** Two separate snapshots show different device totals. Two Windows records were reported enabled, without MDM association and noncompliant. Definitions, ownership and policy context are unavailable. | Inventory definitions and timestamps, asset ownership, device activity, management association and compliance policy records. |
-| IAM-05 | Govern enterprise applications, permissions and credentials. | UNI-023, UNI-029 | **Not assessed.** A third-party document-integration application inventory entry was observed. Ownership, permissions, consent, credentials and activity were not reviewed. | Application and service principal records, owners, configured API permissions, consent grants, credential metadata and sign-in activity. |
-| IAM-06 | Govern user self-service capabilities. | UNI-027 | **Partially evidenced.** The screenshot records displayed values for application registration, group creation, tenant creation and related settings. Effective policy behaviour and business rationale are unknown. | Effective settings and policy precedence, approved rationale, exception records, application consent and group lifecycle controls. |
-| IAM-07 | Make authentication and external access controls reviewable. | UNI-025, UNI-026, UNI-028 | **Not assessed.** The inspected account could not access recommendations, authentication methods or cross-tenant settings. External collaboration values were not reliably readable. | Authorised, redacted configuration evidence for authentication methods, Conditional Access and cross-tenant policies. |
-| IAM-08 | Base permission conclusions on a consistent view of all relevant scopes. | UNI-019 to UNI-022, UNI-031 | **Partially evidenced.** The setting was displayed as No, which according to Microsoft's documentation removes the User Access Administrator assignment created through that specific elevation switch. The selected-subscription view returned no assignments. The review did not enumerate every other possible Azure scope or permission source. | Existing authoritative delegation records and scope-specific role assignment evidence. No further access to the original environment is proposed. |
+| IAM-01 | Coordinate identity lifecycle and leaver deprovisioning across connected services. | UNI-032, UNI-033, UNI-034, UNI-035 | **Partially evidenced.** The student SSO account was reportedly deactivated a few days after the formal degree award. The account holder reports that webmail remained accessible and that the university email was used to register for student benefits. The reason for the different service outcomes and the applicable retention and eligibility rules are unknown. | Approved student leaver and retention procedures, identity-source map, service-specific deprovisioning records for SSO and webmail, benefit-provider eligibility terms and relevant existing authentication records. |
+| IAM-02 | Govern account-level directory visibility and assigned permissions according to approved need. | UNI-019, UNI-020, UNI-022 | **Partially evidenced.** The account profile displayed Member and Enabled status, no listed group memberships, application assignments or assigned Entra directory roles. The Administrative units page displayed no administrative units. These views do not establish all effective permissions or access granted through other mechanisms. | Authoritative directory role assignments, group-derived access, delegated permissions, application permissions and relevant access policy records. |
+| IAM-03 | Review privileged access and Azure resource permissions at the relevant scopes. | UNI-020, UNI-021, UNI-031 | **Partially evidenced.** The inspected PIM views displayed no active or eligible Entra role assignments, but also displayed a licensing notice. The Azure access-management setting was No, which Microsoft documents as removing the User Access Administrator assignment created through that specific per-user Global Administrator elevation switch. No subscriptions were visible in the selected directory context and the selected-subscription view returned no role assignments. The complete effective Azure permission set was not established. | Authoritative Entra privileged-role records and Azure RBAC assignments at relevant management-group, subscription and resource scopes, including direct, inherited and separately assigned permissions. |
+| IAM-04 | Maintain accurate device inventory, ownership and lifecycle records. | UNI-023 | **Partially evidenced.** The single inventory snapshot displayed 98 devices, 74 stale devices, 98 unmanaged devices and 2 noncompliant devices. The meanings, thresholds, ownership and policy context of these labels were not established. These values do not demonstrate device compromise or a control failure. | Inventory definitions and timestamps, asset ownership, device activity, management association, compliance policy and approved lifecycle records. |
+| IAM-05 | Govern enterprise applications, ownership, permissions and credentials. | UNI-023, UNI-029 | **Not assessed.** One application was displayed in the tenant overview and a user-supplied inventory row identified a third-party document-integration application. Ownership, business purpose, API permissions, consent, credentials and activity were not reviewed. | Application and service principal records, accountable owners, configured API permissions, consent grants, credential metadata and sign-in activity. |
+| IAM-06 | Govern user self-service capabilities and their compensating controls. | UNI-027 | **Partially evidenced.** The screenshot records displayed values for application registration, group creation, tenant creation and related settings. Effective behaviour, policy precedence, exceptions and business rationale are unknown. | Effective settings and policy precedence, approved rationale, exception records, application consent controls and group lifecycle governance. |
+| IAM-07 | Make authentication and external access controls reviewable. | UNI-025, UNI-026, UNI-028 | **Not assessed.** The inspected account could not access recommendations, authentication methods or cross-tenant settings. External collaboration values were not reliably readable. These are evidence coverage limitations, not evidence of weak or absent controls. | Authorised, appropriately redacted configuration evidence for authentication methods, Conditional Access, external collaboration and cross-tenant policies. |
 
-## Link to the risk register
+## Cross-reference to the risk register
 
-The control objectives connect to the conditional scenarios as follows:
-
-| Control objective | Related risk scenarios |
+| Control objective | Related risk scenario |
 |---|---|
-| IAM-01: identity lifecycle | R-01 |
-| IAM-02 and IAM-06: permission scope and least privilege | R-02 |
-| IAM-03: device ownership and lifecycle | R-03 |
-| IAM-04: application ownership and permissions | R-04 |
-| Evidence and event reconstruction | Assessment limitation, not an organisational risk |
-| IAM-05: user self-service and external access governance | R-05 |
-| IAM-07: authentication and external access reviewability | Assessment limitation, not an organisational risk |
-
-The risk register records potential scenarios. It does not change the evidence status assigned in this assessment.
+| IAM-01: identity lifecycle and leaver deprovisioning | R-01 |
+| IAM-02: account-level directory visibility and assigned permissions | R-02 |
+| IAM-03: privileged access and Azure resource permissions | R-02 |
+| IAM-04: device inventory and lifecycle | R-03 |
+| IAM-05: enterprise application governance | R-04 |
+| IAM-06: user self-service governance | R-05 |
+| IAM-07: authentication and external access reviewability | No risk scenario assigned; current issue is an assessment coverage limitation |
 
 ## Cross-cutting observations
 
 **Ownership:** The supplied material does not identify accountable owners for the services, device records or application entry. This is unknown, not proof that ownership is absent.
 
-**Logging:** Raw authentication transcripts, directory audit logs, application sign-in records and configuration exports are not included. This limits independent reconstruction.
+**Logging:** Raw authentication records, directory audit logs, application sign-in records and configuration exports are not included. This limits independent reconstruction.
 
 **Access reviews and separation of duties:** No evidence was supplied to assess their design, frequency or operation.
 
 ## Overall assessment
 
-The strongest control question concerns cross-service leaver deprovisioning. The permission-scope review remains limited to the available account and selected-subscription views. Device, application and self-service observations identify areas an authorised institutional review could examine.
+The strongest control question concerns identity lifecycle coordination after student status ends, including service-specific access and the account holder's subsequent discovery of an accessible Microsoft cloud environment. Account-level directory and privileged-access observations are limited to the portal views available during the review. Device, application and self-service observations identify areas for further examination by an authorised institutional reviewer.
 
 The evidence does not support an overall IAM maturity score, a finding of excessive privilege or a conclusion that a control failed. The evidence requirements above describe what would be needed for a properly authorised assessment; they are not instructions to access or test the original environment.
