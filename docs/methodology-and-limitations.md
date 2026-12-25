@@ -11,7 +11,7 @@ The material reviewed consists of:
 - User-reported continued access to university webmail after SSO deactivation.
 - User-reported use of the university email address to register for student benefits and services.
 - User-reported discovery of an accessible university-associated Microsoft cloud environment after signing in to the Azure portal with the university email credentials.
-- Microsoft portal screenshots supplied on 24 December 2026.
+- Microsoft portal screenshots supplied on 24 and 25 December 2026.
 - A user-supplied enterprise application inventory row.
 - Technical and governance references used to interpret the observations.
 
@@ -71,7 +71,7 @@ The analysis does not infer:
 - The initial Azure portal discovery is user-reported; the repository does not include the original sign-in capture or tenant identifier.
 - The PIM views displayed a licensing notice; the portal screenshots do not prove that every possible role assignment or permission source was enumerated.
 - The selected Azure subscription view does not establish permissions at every possible scope.
-- Device metric definitions, thresholds, ownership and policy context were not available. UNI-023 is the sole inventory snapshot used.
+- Device metric definitions, thresholds, ownership and policy context were not available. UNI-023 records the 24 December snapshot; UNI-036 records a second screenshot set supplied on 25 December with matching headline counts. The Devices overview warns that some figures may not reflect all recent changes.
 - Application ownership, API permissions, consent grants, credentials and activity were not reviewed.
 - Authentication methods, recommendations and cross-tenant settings were inaccessible or unreadable from the inspected account context.
 
