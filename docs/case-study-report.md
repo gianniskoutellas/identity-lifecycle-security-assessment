@@ -4,38 +4,31 @@
 
 ## Executive summary
 
-This retrospective case study examines a reported difference between student-facing SSO access and continued university webmail access after formal degree conferral. A later Microsoft Entra portal screenshot displayed the associated directory account as enabled. The purpose was to determine what the available evidence could support about identity lifecycle and access governance without turning incomplete observations into claims of a security incident or control failure.
-
-The strongest conclusion is limited: separate services reportedly produced different access outcomes, and the later directory screenshot displayed an enabled account. The identity architecture, retention requirements and cause are unknown.
+This retrospective case study examines identity lifecycle and access governance observations relating to a former university student account and the associated Microsoft Entra environment. The student SSO account was reportedly deactivated at formal degree award in June 2026. A later SSO login attempt returned an account-not-found response. A Microsoft Entra portal screenshot supplied on 24 December 2026 displayed the associated directory account as enabled. The assessment also reviews selected account, tenant, privileged-access, device, application and tenant-configuration views.
 
 ## Timeline and context
 
 - **February 2026:** The account holder completed the MSc academic requirements and received the thesis grade and an MSc completion document.
 - **June 2026:** The formal degree award took place. At that time the university requested return of the student ID and deactivated the student SSO account.
 - **Approximately one month after formal conferral:** A later attempt to log in to the university SSO portal returned an account-not-found message.
-- **After the SSO login failure:** The account holder reported that university webmail continued to accept the same credentials and remained functional.
-- **24 December 2026:** Supplied read-only Microsoft Entra portal screenshots displayed the associated account as enabled.
 
-The June administrative action and the later SSO portal response are separate events. The later portal response does not establish when or how an underlying directory object changed state.
 
 ## Scope and method
 
 The work used user-reported chronology, investigation handoffs, supplied portal screenshots from a limited read-only review and a user-supplied application inventory row. Each retained observation has an evidence ID, provenance and limitation in the [Evidence Register](evidence-register.md).
 
 The analysis separates:
-- Service authentication outcomes from directory-object state.
+- SSO service responses from directory-object state.
 - Microsoft Entra directory roles from Azure role-based access control (RBAC).
 - Application inventory visibility from effective application permissions.
-- Device enabled status, management association and compliance state.
-- Source observations from hypotheses and conclusions.
-
-An earlier investigation handoff separately reported successful POP3 authentication after the SSO failure. Its raw transcript is unavailable, so it remains a handoff-reported observation and is not presented as independently reproduced.
+- Device inventory, stale status, management association and compliance status.
+- Source observations from interpretation and conditional risk scenarios.
 
 ## Findings
 
 ### Identity lifecycle
 
-The reported SSO account-not-found response and continued webmail access concern separate services. A later screenshot showed the associated Entra account as enabled. These observations raise a question about service-specific identity lifecycle dependencies, but do not establish whether the services shared an identity store, whether mailbox retention was intentional or whether a control failed.
+The account holder completed the MSc academic requirements and received the thesis grade and an MSc completion document in February 2026. The formal degree award took place in June 2026. At that time, the university requested return of the student ID and deactivated the student SSO account. Approximately one month after formal conferral, a later SSO login attempt returned an account-not-found response. A supplied Microsoft Entra account screenshot dated 24 December 2026 displayed the associated account as enabled. The cause, identity architecture and formal retention requirements are unknown.
 
 ### Account and permissions
 
@@ -47,9 +40,7 @@ The evidence does not establish Global Administrator, Owner, User Access Adminis
 
 ### Tenant and device inventory
 
-The 24 December 2026 tenant overview displayed 153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices and 2 noncompliant devices. An earlier screenshot displayed 97 devices, 73 stale devices, 97 unmanaged devices and 2 noncompliant devices. The snapshots are retained separately; their differences are unexplained.
-
-Two Windows device records were reported as enabled, without MDM association and noncompliant. Ownership, last activity, intended management design and applicable policy context were not established. These observations do not demonstrate compromise.
+The sole inventory snapshot used in this assessment is UNI-023, supplied on 24 December 2026: 153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application. These are point-in-time portal values, not independently verified tenant-wide measurements. Earlier inventory figures are excluded. Metric definitions, thresholds, ownership and policy context were not established.
 
 ### Application governance
 
@@ -73,7 +64,7 @@ The [Regulatory and Standards Mapping](regulatory-and-standards-mapping.md) iden
 
 The available material does not establish:
 - The university's identity architecture or formal retention requirements.
-- The cause of the different SSO and webmail outcomes.
+- The cause of the later SSO account-not-found response.
 - The complete effective Entra or Azure permission set.
 - Device compromise, unauthorised persistence or application compromise.
 - A confirmed vulnerability, security incident or institutional control failure.
@@ -82,7 +73,7 @@ The available material does not establish:
 ## Recommendations for a properly authorised institutional review
 
 1. Compare the approved student-status and leaver procedures with existing service-specific deprovisioning records.
-2. Map identity sources and authentication dependencies for SSO, webmail and any legacy services.
+2. Review identity sources, account lifecycle dependencies and directory-object state transitions.
 3. Reconcile directory roles, delegated permissions, application permissions and Azure RBAC separately at relevant scopes.
 4. Establish ownership and lifecycle context for device records and enterprise applications.
 5. Review self-service settings alongside effective policy behaviour and compensating controls.
@@ -96,4 +87,4 @@ The inspection was self-initiated and was not authorised, commissioned or endors
 
 This is an independent educational portfolio project, not a commissioned audit, penetration test or professional implementation engagement. It demonstrates evidence classification, interpretation of selected Entra portal views, IAM control analysis and regulatory mapping. It does not claim professional cybersecurity implementation, audit or regulatory-compliance experience.
 
-**CV-ready description:** Analysed a reported post-graduation access discrepancy involving student-facing SSO, university webmail and Microsoft Entra ID. Reviewed supplied read-only directory evidence, distinguished authentication outcomes from directory and Azure permission models, and produced an evidence register, IAM control assessment, conditional risk register and NIST/NIS2/GDPR mapping.
+**CV-ready description:** Reviewed supplied Microsoft Entra ID portal evidence covering account state, tenant inventory, privileged-access visibility, device governance and application inventory. Produced an evidence register, IAM control assessment, conditional risk register and NIST/NIS2/GDPR mapping.
