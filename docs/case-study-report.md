@@ -39,9 +39,9 @@ The reported SSO account-not-found response and continued webmail access concern
 
 ### Account and permissions
 
-The account profile displayed Member and Enabled status, with no listed group memberships, application assignments or assigned Entra directory roles. The inspected PIM views displayed no active or eligible Entra role assignments. A licensing notice was also displayed in PIM, limiting what could be concluded from those views.
+The account profile displayed Member and Enabled status, with no listed group memberships, application assignments or assigned Entra directory roles. The inspected PIM views displayed no active or eligible Entra role assignments. A licensing notice was also displayed in PIM. The account's separate Assigned roles page displayed no directory roles. The PIM notice limits the completeness of conclusions drawn from PIM views; it does not negate the separate account-page observation.
 
-The tenant Properties page showed the **“Access management for Azure resources” setting as disabled**. The selected Azure subscription view displayed no visible subscriptions and returned no role assignments for the selected subscription. These are limited portal observations. They do not enumerate every possible Azure RBAC scope or permission source and do not prove the absence of all other permissions.
+The tenant Properties page showed the **“Access management for Azure resources” setting as disabled**. Microsoft documents this as a per-user Global Administrator elevation switch: setting it to No removes the User Access Administrator assignment created through that switch. The selected Azure subscription view displayed no visible subscriptions and returned no role assignments for the selected subscription. These are limited portal observations. They do not enumerate other direct, inherited or separately assigned Azure RBAC permissions and do not prove the absence of all other permissions.
 
 The evidence does not establish Global Administrator, Owner, User Access Administrator or unrestricted Azure access.
 
