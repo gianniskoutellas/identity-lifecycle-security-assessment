@@ -12,7 +12,6 @@ The inspection was self-initiated and was not institutionally authorised. The su
 - **Partially evidenced:** Some evidence exists, but it does not establish control design or operation.
 - **Not assessed:** The available material does not support a judgment.
 - **Not established:** A suspected weakness has not been demonstrated.
-- **Unresolved:** Available observations conflict or do not support a reliable interpretation. Use only where a specific discrepancy remains open.
 
 These labels describe the evidence in this case, not the institution's overall control maturity. **Observed** means that a source reports or displays the item; it does not mean the original test was independently reproduced. Provenance and source limitations remain controlling.
 
@@ -42,7 +41,7 @@ The control objectives connect to the conditional scenarios as follows:
 | IAM-04: device ownership and lifecycle | R-03 |
 | IAM-05: application ownership and permissions | R-04 |
 | Evidence and event reconstruction | Assessment limitation, not an organisational risk |
-| IAM-06: user self-service governance | R-06 |
+| IAM-06: user self-service governance | R-05 |
 | IAM-07: authentication and external access reviewability | Assessment limitation, not an organisational risk |
 
 The risk register records potential scenarios. It does not change the evidence status assigned in this assessment.
@@ -57,6 +56,6 @@ The risk register records potential scenarios. It does not change the evidence s
 
 ## Overall assessment
 
-The strongest control question concerns cross-service leaver deprovisioning. The permission-scope discrepancy is a separate unresolved issue. Device, application and self-service observations identify areas an authorised institutional review could examine.
+The strongest control question concerns cross-service leaver deprovisioning. The permission-scope review remains limited to the available account and selected-subscription views. Device, application and self-service observations identify areas an authorised institutional review could examine.
 
 The evidence does not support an overall IAM maturity score, a finding of excessive privilege or a conclusion that a control failed. The evidence requirements above describe what would be needed for a properly authorised assessment; they are not instructions to access or test the original environment.
