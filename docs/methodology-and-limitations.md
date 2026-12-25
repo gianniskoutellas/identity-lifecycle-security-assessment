@@ -8,7 +8,7 @@ This document defines the scope, method and evidence limitations of the retrospe
 
 The material reviewed consists of:
 - Investigation handoffs dated 19 and 23 December 2026.
-- User-confirmed chronology concerning academic completion, formal degree award and student SSO deactivation.
+- User-confirmed chronology concerning academic completion, formal degree award and student SSO deactivation, plus the reported continued access to university webmail after the SSO login failure.
 - Microsoft Entra portal screenshots supplied on 24 December 2026.
 - A user-supplied enterprise application inventory row.
 - Technical and governance references used to interpret the observations.
@@ -27,7 +27,7 @@ The project does not include:
 
 ## Method
 
-1. Reconstruct the reported chronology while keeping February academic completion separate from the June formal degree award and later SSO portal response.
+1. Reconstruct the reported chronology while keeping February academic completion separate from the June formal degree award, later SSO portal response and reported continued webmail access.
 2. Assign evidence IDs and record provenance, classification and limitations.
 3. Separate source statements from interpretation and hypotheses.
 4. Distinguish Entra directory roles, Azure RBAC and application permissions.
@@ -39,9 +39,9 @@ The project does not include:
 
 A screenshot transcription records what a portal displayed at a point in time. It is not a tenant export or independent validation of effective policy behaviour. A handoff summary is not represented as a raw artefact reviewed in this repository.
 
-The repository does not contain original screenshots, raw protocol transcripts, original message headers, raw connectivity test outputs, tenant exports, sign-in logs, device policy records or application permission records. Evidence records are retrospective summaries and must not be described as independently reproduced unless the underlying artefact is later added and reviewed.
+The repository does not contain original screenshots, tenant exports, sign-in logs, device policy records or application permission records. The webmail access observation is based on user recollection; raw login/session logs and original webmail screenshots are not included. Detailed mail-service protocol testing, client configuration, message content and mail-server fingerprinting are not part of this case study. Evidence records are retrospective summaries and must not be described as independently reproduced unless the underlying artefact is later added and reviewed.
 
-Account, tenant and object identifiers, credentials and other people's personal data are not included. The separate mail-service investigation is outside the scope of this case study.
+Account, tenant and object identifiers, credentials and other people's personal data are not included. The high-level webmail access outcome is retained because it is relevant to cross-service identity lifecycle. The underlying detailed mail-service investigation remains outside the scope of this case study.
 
 ## Interpretation boundaries
 
@@ -59,7 +59,8 @@ The analysis does not infer:
 
 - The exact dates of the June administrative actions and later SSO response are not preserved.
 - The university's formal student-status and identity lifecycle policies were not supplied.
-- The identity architecture and account lifecycle dependencies are unknown.
+- The identity architecture and account lifecycle dependencies across SSO and webmail are unknown.
+- The reported continued webmail access is based on user recollection and is not independently verified by retained session logs or original screenshots.
 - The PIM views displayed a licensing notice; the portal screenshots do not prove that every possible role assignment or permission source was enumerated.
 - The selected Azure subscription view does not establish permissions at every possible scope.
 - Device metric definitions, thresholds, ownership and policy context were not available. UNI-023 is the sole inventory snapshot used; earlier figures are excluded.
