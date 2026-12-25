@@ -26,7 +26,7 @@ The analysis draws on:
 - Supplied Microsoft Entra portal screenshots reviewed during a read-only inspection.
 - Screenshot transcriptions and evidence records with explicit provenance and limitations.
 
-The original screenshots, raw protocol transcripts, tenant exports, sign-in logs, device policy records and application permission records are not included. The repository therefore does not present the underlying observations as independently reproducible.
+The original screenshots, raw protocol transcripts, tenant exports, sign-in logs, device policy records and application permission records are not included. The repository therefore does not present the underlying observations as independently reproducible. Nonessential mail-server fingerprints, endpoint details, mail-client configuration and named third-party application/vendor details have been excluded from this public version.
 
 See the [Evidence Register](docs/evidence-register.md) for record-level provenance and limitations.
 
@@ -34,11 +34,11 @@ See the [Evidence Register](docs/evidence-register.md) for record-level provenan
 
 - The SSO account-not-found response and continued webmail access are observations about separate services. They do not establish the university's identity architecture or prove that an account was deleted or retained across all services.
 - The inspected account profile displayed an enabled Member account with no listed group memberships, application assignments or assigned Entra directory roles.
-- The inspected PIM views displayed no active or eligible Entra role assignments.
-- A tenant Properties statement concerning management of access to Azure subscriptions and management groups could not be reconciled with the other inspected views. It is not proof of Global Administrator, Owner, User Access Administrator or unrestricted Azure access.
+- The inspected PIM views displayed no active or eligible Entra role assignments, although a licensing notice limited what could be concluded from those views.
+- The tenant Properties page showed the “Access management for Azure resources” setting as disabled. This does not establish the complete set of Azure RBAC assignments or exclude other permission paths.
 - The available device and application inventory observations raise governance questions but do not establish a control failure or excessive access.
 
-The analysis distinguishes authentication from authorisation, Entra directory roles from Azure RBAC and application permissions, and direct observations from hypotheses.
+The analysis distinguishes authentication from authorisation, Entra directory roles from Azure RBAC and application permissions, and direct observations from hypotheses. The academic requirements were completed and the MSc completion document and thesis grade were received in February 2026; the formal degree award took place in June 2026. The later SSO account-not-found response is a separate subsequent observation.
 
 ## Deliverables
 
