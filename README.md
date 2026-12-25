@@ -35,6 +35,7 @@ The academic requirements for the MSc were completed and the thesis grade and co
 | [Methodology and Limitations](docs/methodology-and-limitations.md) | Scope, method, exclusions and evidence constraints |
 | [Evidence Workflow](docs/diagrams/assessment-evidence-flow.md) | Analytical workflow |
 | [Identity Lifecycle Diagram](docs/diagrams/identity-lifecycle-observation.md) | Reported sequence and unresolved relationships |
+| [Technical and Regulatory References](references/technical-references.md) | Primary Microsoft, NIST, EU and Greek legal sources |
 
 ## Capabilities demonstrated
 
