@@ -10,8 +10,8 @@ A thematic relationship does not establish that a control was implemented or fai
 
 | CSF 2.0 category | Case relevance |
 |---|---|
-| ID.AM, Asset Management | Tenant device and application inventory observations: UNI-006, UNI-007, UNI-017 and UNI-023. |
-| PR.AA, Identity Management, Authentication and Access Control | Reported service authentication outcomes, account state, role visibility and user settings: UNI-002, UNI-003, UNI-005, UNI-019 to UNI-022, UNI-027 and UNI-028. |
+| ID.AM, Asset Management | Tenant device and application inventory observations: UNI-023 and UNI-029. |
+| PR.AA, Identity Management, Authentication and Access Control | Account state, role visibility and user settings: UNI-019 to UNI-022, UNI-027 and UNI-028. |
 | DE.CM, Continuous Monitoring | Relevant to the types of identity and service logs that would support reconstruction. Their absence from this portfolio does not establish an organisational monitoring gap. |
 | GV.PO, Policy | Relevant to leaver processes and self-service governance. No institutional policy was supplied. |
 | GV.RR, Roles, Responsibilities and Authorities | Relevant to ownership of identity services, groups and applications. Ownership was not established. |
@@ -40,9 +40,9 @@ The cited control identifiers should be read with their control statements and a
 
 | Case topic | Relevant NIST SP 800-53 controls | Evidence references | Interpretation boundary |
 |---|---|---|---|
-| Student identity lifecycle across SSO, webmail and reported legacy mail access | AC-2, IA-2, IA-5 | UNI-002, UNI-003, UNI-019, UNI-032, UNI-033 | AC-2 is the more direct account-lifecycle reference. IA-5 may be relevant where service-specific authenticators or credentials are involved. PS-4 is not treated as a direct student-status control mapping. The observations do not establish the applicable retention rule or a failed lifecycle process. |
+| Student identity lifecycle and account state | AC-2, IA-2 | UNI-019, UNI-032 | The observations do not establish the applicable retention rule or a failed lifecycle process. |
 | Role visibility and Azure RBAC review limitations | AC-2, AC-3, AC-6 | UNI-005, UNI-019 to UNI-022, UNI-031 | Microsoft documents this switch as a per-user Global Administrator elevation path: setting it to Yes assigns User Access Administrator at Azure RBAC root scope (/), while setting it to No removes that elevation assignment. The supplied screenshot showed No. This does not exclude other direct, inherited or separately assigned Azure RBAC permissions. |
-| Device inventory and lifecycle | CM-8, AC-2 | UNI-006, UNI-007, UNI-023 | The two snapshots and device labels require context; they do not establish compromise or control failure. |
+| Device inventory and lifecycle | CM-8, AC-2 | UNI-023 | The latest snapshot's device labels require context; they do not establish compromise or control failure. |
 | Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-017, UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
 | Identity event reconstruction | AU-2 | Evidence limitations across the register | Missing source logs from this portfolio are an evidence limitation, not proof that institutional logging is absent. |
 | User self-service settings | AC-2, AC-6 | UNI-027 | Displayed settings do not establish effective behaviour, policy precedence or absence of compensating controls. |
