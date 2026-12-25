@@ -23,7 +23,7 @@ The case study examines the relationship between post-graduation identity lifecy
 
 ## Selected tenant observations
 
-The sole tenant inventory snapshot used is UNI-023, transcribed from a portal screenshot supplied on 24 December 2026: **153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application.** These are point-in-time portal values, not independently verified tenant-wide measurements.
+The 24 December snapshot (UNI-023) and a second screenshot set supplied on 25 December (UNI-036) display matching headline inventory counts: **153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application.** The 25 December Devices overview warns that some figures may not reflect all recent changes. These are portal-reported point-in-time values, not independently verified tenant-wide measurements.
 
 Other reviewed views displayed an enabled Member account, no listed group memberships, application assignments or assigned Entra directory roles, and no active or eligible Entra role assignments in the inspected PIM views. A licensing notice limited what could be concluded from PIM. The Microsoft Entra Properties page displayed the per-user “Access management for Azure resources” setting as No. The selected Azure subscription view did not show visible subscriptions or role assignments for the selected subscription. These observations do not establish the complete effective permission set or the security posture of the entire tenant.
 
