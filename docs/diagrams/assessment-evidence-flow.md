@@ -1,42 +1,42 @@
 # Assessment Evidence Workflow
 
-This workflow describes the analytical process used in the case study. It is not a technical testing procedure.
+This workflow describes how the reported post-graduation discovery and subsequent portal observations were converted into a bounded IAM governance assessment. It is an analytical process, not a technical testing procedure.
 
 ```mermaid
 flowchart TD
-    A["Source material"] --> B["Record source type and date"]
-    B --> C["Assign evidence ID"]
-    C --> D["Classify observation status"]
-    D --> E["Separate source statement from interpretation"]
-    E --> F["Record limitations and unknowns"]
-    F --> G["Map to IAM control objective"]
-    G --> H["Describe conditional risk scenario"]
-    H --> I["Identify evidence needed to validate"]
-    I --> J["Draft findings and recommendations"]
-    J --> K["Cross-document consistency review"]
-    K --> L["Privacy, authorisation and disclosure review"]
-    L --> M["Portfolio deliverables"]
+    A["Reported post-graduation events"]
+    B["Webmail and student-benefit access reported"]
+    C["Azure portal discovery reported"]
+    D["Supplied portal screenshots and inventory entry"]
+    E["Record source type, date and provenance"]
+    F["Assign evidence ID"]
+    G["Separate user statement from screenshot observation"]
+    H["Record limitations and unknowns"]
+    I["Map observations to IAM control objectives"]
+    J["Describe conditional risk scenarios"]
+    K["Identify evidence needed for validation"]
+    L["Prepare findings and recommendations"]
+    M["Cross-document consistency review"]
+    N["Privacy, authorisation and disclosure review"]
+    O["Portfolio deliverables"]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J --> K --> L --> M --> N --> O
 ```
 
 ## Evidence classification
 
-The evidence register uses **Recorded Observation** for source-reported or screenshot-displayed observations. This label does not mean independent reproduction.
+The evidence register distinguishes:
+- **User-reported event:** An event or action described by the account holder, not independently verified unless a supporting artefact is identified.
+- **Portal screenshot transcription:** A value or state displayed in supplied portal material, not an exported configuration record.
+- **User-supplied inventory entry:** An entry supplied by the account holder from an inventory record.
 
-The provenance field identifies the source type, including:
-- User-confirmed statement.
-- Handoff summary.
-- Screenshot transcription.
-- Portal screenshot transcription.
-- Configuration note.
-- Local archive report.
-
-The other classifications currently used in this register are **Unverified Hypothesis** and **Scope History**. The register does not contain lab results or a separate not-reproducible test classification. If future lab work is added, it must use separate LAB identifiers and remain distinct from observations about the original environment.
+The provenance field identifies the source type and date where known. It does not assign a confidence score.
 
 ## Interpretation safeguards
 
-- Provenance is not a confidence score.
+- A user-reported event is not a raw authentication record.
 - A screenshot transcription is not a tenant export.
-- A handoff summary is not a raw protocol transcript.
+- Azure portal access does not establish Azure resource permissions.
 - An access-denied response is a coverage limitation, not proof of weak configuration.
 - A control mapping is not proof of implementation or failure.
 - A conditional risk scenario is not a confirmed incident.
