@@ -20,7 +20,7 @@ CSF categories organise the discussion. They are not a certification or maturity
 
 ## NIST SP 800-53 Rev. 5
 
-The following controls are useful reference points. They are not asserted as a selected baseline for the university.
+The following controls are useful reference points. The current NIST catalogue is SP 800-53 Release 5.2.0 (published 27 August 2025). They are not asserted as a selected baseline for the university.
 
 | Control | Relevance |
 |---|---|
@@ -31,7 +31,7 @@ The following controls are useful reference points. They are not asserted as a s
 | IA-5, Authenticator Management | Management of authenticators and credentials. |
 | AU-2, Event Logging | Defining events for which logging is required. |
 | CM-8, System Component Inventory | Maintaining system component inventories. |
-| PS-4, Personnel Termination | Disabling access and retrieving organisational property when employment or affiliation ends. |
+| PS-4, Personnel Termination | Primarily addresses personnel termination in an employment context. It is not directly mapped to the end of student status in this case. |
 | SA-9, External System Services | Defining and monitoring security requirements for external services, where applicable. |
 
 The cited control identifiers should be read with their control statements and applicable enhancements in the NIST publication. This project does not assess control implementation.
@@ -40,7 +40,7 @@ The cited control identifiers should be read with their control statements and a
 
 | Case topic | Relevant NIST SP 800-53 controls | Evidence references | Interpretation boundary |
 |---|---|---|---|
-| Leaver lifecycle across SSO, webmail and reported POP3 access | AC-2, IA-2, PS-4 | UNI-002, UNI-003, UNI-019, UNI-032, UNI-033 | The observations raise a lifecycle question. They do not establish the applicable retention rule or a failed termination process. |
+| Student identity lifecycle across SSO, webmail and reported legacy mail access | AC-2, IA-2, IA-5 | UNI-002, UNI-003, UNI-019, UNI-032, UNI-033 | AC-2 is the more direct account-lifecycle reference. IA-5 may be relevant where service-specific authenticators or credentials are involved. PS-4 is not treated as a direct student-status control mapping. The observations do not establish the applicable retention rule or a failed lifecycle process. |
 | Role visibility and unresolved Azure access-management statement | AC-2, AC-3, AC-6 | UNI-005, UNI-019 to UNI-022, UNI-031 | The inspected views do not establish the complete effective permission set. |
 | Device inventory and lifecycle | CM-8, AC-2 | UNI-006, UNI-007, UNI-023 | The two snapshots and device labels require context; they do not establish compromise or control failure. |
 | Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-017, UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
@@ -56,7 +56,7 @@ Article 21(2) is relevant at a thematic level:
 - **Article 21(2)(f):** policies and procedures to assess the effectiveness of cybersecurity risk-management measures.
 - **Article 21(2)(i):** human resources security, access control policies and asset management.
 
-The reported post-graduation access outcomes relate thematically to access control and the human-resources dimension of leaver processes. Device and application inventory observations relate to asset management. The available evidence is insufficient to evaluate the institution's measures.
+The reported post-graduation access outcomes relate thematically to access control and identity lifecycle governance. The human-resources security element is not treated as a direct finding from the end of student status. Device and application inventory observations relate to asset management. The available evidence is insufficient to evaluate the institution's measures.
 
 Greek Law 5160/2024 transposes NIS2 into Greek law. The project does not establish whether the university is an essential or important entity, whether a particular service is in scope or whether any legal duty was breached.
 
@@ -74,7 +74,7 @@ The project does not determine controller or processor roles for a specific acti
 ## References
 
 1. NIST, [Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29), NIST CSWP 29 (2024). See the CSF Core for category and subcategory definitions.
-2. NIST, [Security and Privacy Controls for Information Systems and Organizations](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), SP 800-53 Rev. 5, including NIST's published updates. The control catalogue and publication notes are available from the landing page.
+2. NIST, [Security and Privacy Controls for Information Systems and Organizations](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), SP 800-53 Release 5.2.0. NIST announced the release on 27 August 2025; the control catalogue and publication notes are available from the landing page.
 3. European Parliament and Council, [Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng), particularly Article 21.
 4. Hellenic Republic, [Law 5160/2024, Government Gazette A' 195/27.11.2024](https://adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf), transposing Directive (EU) 2022/2555.
 5. European Parliament and Council, [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), particularly Articles 5, 25 and 32.
