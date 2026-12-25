@@ -78,7 +78,7 @@ The selected Azure subscription view displayed no visible subscriptions and retu
 
 ### 4.5 Tenant, device and application observations
 
-The sole inventory snapshot used is UNI-023, supplied on 24 December 2026: 153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application. These are point-in-time portal values, not independently verified tenant-wide measurements. Metric definitions, thresholds, ownership and policy context were not established.
+The 24 December inventory snapshot (UNI-023) and a second screenshot set supplied on 25 December (UNI-036) display matching headline counts: 153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application. The 25 December Devices overview warns that some figures may not reflect all recent changes. These are portal-reported point-in-time values, not independently verified tenant-wide measurements. Metric definitions, thresholds, ownership and policy context were not established.
 
 A third-party document-integration application entry was visible in a user-supplied inventory row. Its ownership, business purpose, API permissions, consent grants, credentials and activity were not assessed. The entry is a governance review topic, not evidence of misconfiguration.
 
