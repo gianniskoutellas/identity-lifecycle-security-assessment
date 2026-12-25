@@ -10,6 +10,10 @@ This retrospective case study examines a reported difference between student-fac
 
 The evidence raises a question about service-specific identity lifecycle dependencies. It does not establish the university's identity architecture, retention requirements, root cause or a failed institutional control.
 
+## Authoritative tenant inventory
+
+The sole inventory snapshot used is UNI-023, transcribed from the 24 December 2026 portal screenshot: **153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application.** These are point-in-time portal values, not independently verified tenant-wide measurements. Earlier inventory figures are excluded.
+
 ## Project work
 
 The project reconstructs the reported chronology, reviews supplied read-only Entra portal screenshots, records evidence provenance and limitations, assesses IAM control objectives, identifies conditional risk scenarios and maps relevant themes to NIST, NIS2 and GDPR.
@@ -18,7 +22,7 @@ The academic requirements for the MSc were completed and the thesis grade and co
 
 ## Principal observations
 
-- The SSO portal reportedly returned an account-not-found response while webmail continued accepting the same credentials.
+- The student SSO account was reportedly deactivated at formal degree award. A later SSO login attempt returned an account-not-found response while a later Entra screenshot displayed the associated account as enabled.
 - A later account profile screenshot displayed an enabled Member account with no listed group memberships, application assignments or assigned Entra directory roles.
 - The inspected PIM views displayed no active or eligible Entra role assignments. A licensing notice limits what can be concluded from those views.
 - The Microsoft Entra Properties page showed the **“Access management for Azure resources” setting as No**. Microsoft documents this as a per-user Global Administrator elevation switch: setting it to No removes the User Access Administrator assignment created through that switch. The selected Azure subscription view displayed no visible subscriptions and returned no role assignments for the selected subscription. These observations do not enumerate other direct, inherited or separately assigned Azure RBAC permissions.
@@ -57,7 +61,7 @@ This is a documentation-only case study. It does not contain a software applicat
 
 The inspection was self-initiated and was not authorised, commissioned or endorsed by the university. The supplied portal review was read-only. No settings were changed and no further interaction with the original environment is planned.
 
-Original screenshots, raw protocol transcripts, tenant exports, sign-in logs, device policy records and application permission records are not included. Nonessential mail-server fingerprints, endpoint details, mail-client configuration and named third-party application/vendor details have been excluded from this public version.
+Original screenshots, tenant exports, sign-in logs, device policy records and application permission records are not included. Account, tenant and object identifiers and personal data are excluded. The separate mail-service investigation is outside this project's scope.
 
 The available evidence does not establish a confirmed vulnerability, compromise, excessive privilege, formal control failure, GDPR infringement or NIS2 noncompliance.
 
