@@ -40,7 +40,7 @@ The cited control identifiers should be read with their control statements and a
 
 | Case topic | Relevant NIST SP 800-53 controls | Evidence references | Interpretation boundary |
 |---|---|---|---|
-| Student identity lifecycle and account state | AC-2, IA-2 | UNI-019, UNI-032 | The observations do not establish the applicable retention rule or a failed lifecycle process. |
+| Student identity lifecycle and service access | AC-2, IA-2 | UNI-019, UNI-032, UNI-033 | The reported difference between SSO rejection and continued webmail access does not establish the applicable retention rule, identity architecture or a failed lifecycle process. |
 | Role visibility and Azure RBAC review limitations | AC-2, AC-3, AC-6 | UNI-019 to UNI-022, UNI-031 | Microsoft documents this switch as a per-user Global Administrator elevation path: setting it to Yes assigns User Access Administrator at Azure RBAC root scope (/), while setting it to No removes that elevation assignment. The supplied screenshot showed No. This does not exclude other direct, inherited or separately assigned Azure RBAC permissions. |
 | Device inventory and lifecycle | CM-8, AC-2 | UNI-023 | The latest snapshot's device labels require context; they do not establish compromise or control failure. |
 | Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
@@ -56,7 +56,7 @@ Article 21(2) is relevant at a thematic level:
 - **Article 21(2)(f):** policies and procedures to assess the effectiveness of cybersecurity risk-management measures.
 - **Article 21(2)(i):** human resources security, access control policies and asset management.
 
-The reported post-graduation access outcomes relate thematically to access control and identity lifecycle governance. The human-resources security element is not treated as a direct finding from the end of student status. Device and application inventory observations relate to asset management. The available evidence is insufficient to evaluate the institution's measures.
+The reported post-graduation SSO and webmail access outcomes relate thematically to access control and identity lifecycle governance. The human-resources security element is not treated as a direct finding from the end of student status. Device and application inventory observations relate to asset management. The available evidence is insufficient to evaluate the institution's measures.
 
 Greek Law 5160/2024 transposes NIS2 into Greek law. The project does not establish whether the university is an essential or important entity, whether a particular service is in scope or whether any legal duty was breached.
 
