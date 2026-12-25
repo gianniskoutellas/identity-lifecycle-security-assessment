@@ -10,7 +10,7 @@ The case concerns post-graduation identity lifecycle, service-specific access an
 
 | CSF 2.0 category | Case relevance |
 |---|---|
-| ID.AM, Asset Management | The tenant device and application inventory observations may inform asset governance review: UNI-023 and UNI-029. |
+| ID.AM, Asset Management | The tenant device and application inventory observations may inform asset governance review: UNI-023, UNI-029 and UNI-036. |
 | PR.AA, Identity Management, Authentication and Access Control | The post-graduation access sequence, account state, role visibility and user settings are relevant to identity and access governance: UNI-019 to UNI-022 and UNI-027 to UNI-035. |
 | DE.CM, Continuous Monitoring | Identity, authentication and service logs would help reconstruct service access and account lifecycle events. Their absence from this portfolio does not establish an organisational monitoring gap. |
 | GV.PO, Policy | Relevant to student leaver procedures, service retention and self-service governance. No institutional policy was supplied. |
@@ -40,7 +40,7 @@ The following controls are useful reference points. They are not asserted as a s
 |---|---|---|---|
 | Post-graduation identity lifecycle and service access | AC-2, IA-2, IA-5 | UNI-032 to UNI-035 | The reported SSO deactivation, continued webmail access and student-benefit registrations do not establish the applicable retention rules, identity architecture or a failed lifecycle process. |
 | Account roles, directory visibility and Azure RBAC review | AC-2, AC-3, AC-6 | UNI-019 to UNI-022, UNI-031 | Portal observations are limited to the account and views inspected. They do not enumerate every permission source or Azure scope. |
-| Device inventory and lifecycle | CM-8, AC-2 | UNI-023 | The point-in-time device labels require definitions and context; they do not establish compromise or control failure. |
+| Device inventory and lifecycle | CM-8, AC-2 | UNI-023, UNI-036 | The point-in-time device labels require definitions and context; they do not establish compromise or control failure. |
 | Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
 | Identity event reconstruction | AU-2 | UNI-032 to UNI-035 and evidence limitations across the register | Missing source logs from this portfolio are an evidence limitation, not proof that institutional logging is absent. |
 | User self-service settings | AC-2, AC-6 | UNI-027 | Displayed settings do not establish effective behaviour, policy precedence or absence of compensating controls. |
