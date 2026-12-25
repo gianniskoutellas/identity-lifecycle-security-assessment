@@ -41,9 +41,9 @@ The cited control identifiers should be read with their control statements and a
 | Case topic | Relevant NIST SP 800-53 controls | Evidence references | Interpretation boundary |
 |---|---|---|---|
 | Student identity lifecycle and account state | AC-2, IA-2 | UNI-019, UNI-032 | The observations do not establish the applicable retention rule or a failed lifecycle process. |
-| Role visibility and Azure RBAC review limitations | AC-2, AC-3, AC-6 | UNI-005, UNI-019 to UNI-022, UNI-031 | Microsoft documents this switch as a per-user Global Administrator elevation path: setting it to Yes assigns User Access Administrator at Azure RBAC root scope (/), while setting it to No removes that elevation assignment. The supplied screenshot showed No. This does not exclude other direct, inherited or separately assigned Azure RBAC permissions. |
+| Role visibility and Azure RBAC review limitations | AC-2, AC-3, AC-6 | UNI-019 to UNI-022, UNI-031 | Microsoft documents this switch as a per-user Global Administrator elevation path: setting it to Yes assigns User Access Administrator at Azure RBAC root scope (/), while setting it to No removes that elevation assignment. The supplied screenshot showed No. This does not exclude other direct, inherited or separately assigned Azure RBAC permissions. |
 | Device inventory and lifecycle | CM-8, AC-2 | UNI-023 | The latest snapshot's device labels require context; they do not establish compromise or control failure. |
-| Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-017, UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
+| Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
 | Identity event reconstruction | AU-2 | Evidence limitations across the register | Missing source logs from this portfolio are an evidence limitation, not proof that institutional logging is absent. |
 | User self-service settings | AC-2, AC-6 | UNI-027 | Displayed settings do not establish effective behaviour, policy precedence or absence of compensating controls. |
 
