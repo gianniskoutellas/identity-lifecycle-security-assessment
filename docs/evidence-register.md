@@ -51,4 +51,4 @@ The repository does not contain the original screenshots or tenant exports. The 
 
 ## 6. Register status
 
-This register is limited to identity lifecycle, Microsoft Entra account and tenant observations, privileged access visibility, device governance, application inventory and relevant tenant configuration. It excludes the separate mail-service investigation and all associated mail-client and protocol observations.
+This register is limited to identity lifecycle, Microsoft Entra account and tenant observations, privileged access visibility, device governance, application inventory and relevant tenant configuration. 
