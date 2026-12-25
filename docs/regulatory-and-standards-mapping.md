@@ -71,18 +71,8 @@ Greek Law 5160/2024 transposes NIS2 into Greek law. The project does not establi
 
 The project does not determine controller or processor roles for a specific activity, establish a personal data breach or conclude that GDPR was infringed.
 
-## Microsoft technical references
-
-- Microsoft Learn, [Elevate access to manage all Azure subscriptions and management groups](https://learn.microsoft.com/en-us/azure/role-based-access-control/elevate-access-global-admin). The setting is per-user; enabling it as a Global Administrator assigns User Access Administrator at root scope (`/`), while setting it to No removes that elevation assignment. This explains the meaning of the observed toggle only; it does not establish other role assignments.
-- Microsoft Learn, [Microsoft Entra licensing](https://learn.microsoft.com/en-us/entra/fundamentals/licensing). Microsoft documents the licensing requirements for PIM, including Microsoft Entra ID P2 or Microsoft Entra ID Governance. The licensing notice in the supplied portal screenshot is recorded as an observation, not an independent tenant licensing audit.
-- Microsoft Learn, [Azure roles, Microsoft Entra roles, and classic subscription administrator roles](https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles). Azure RBAC and Microsoft Entra directory role assignments are separate authorization systems by default.
-
 ## References
 
-1. NIST, [Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29), NIST CSWP 29 (2024). See the CSF Core for category and subcategory definitions.
-2. NIST, [Security and Privacy Controls for Information Systems and Organizations](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), SP 800-53 Release 5.2.0. NIST announced the release on 27 August 2025; the control catalogue and publication notes are available from the landing page.
-3. European Parliament and Council, [Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng), particularly Article 21.
-4. Hellenic Republic, [Law 5160/2024, Government Gazette A' 195/27.11.2024](https://adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf), transposing Directive (EU) 2022/2555.
-5. European Parliament and Council, [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), particularly Articles 5, 25 and 32.
+The primary Microsoft, NIST, EU and Greek legal sources are catalogued in [Technical and Regulatory References](../references/technical-references.md). The catalogue records the scope and interpretation limits of each source.
 
 The mapping identifies why the observations may be relevant. It does not convert them into confirmed control deficiencies or legal violations.
