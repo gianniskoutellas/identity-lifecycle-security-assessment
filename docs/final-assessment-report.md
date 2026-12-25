@@ -20,7 +20,7 @@ The work used user-reported chronology, investigation handoffs, supplied portal 
 - The supplied account profile displayed an enabled Member account with no listed group memberships, application assignments or assigned Entra directory roles. The inspected PIM views displayed no active or eligible role assignments.
 - A tenant Properties statement about managing access to Azure subscriptions and management groups could not be reconciled with the other inspected views. Its effective meaning and scope remain unknown.
 - Tenant inventory screenshots showed 153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices and 2 noncompliant devices in the later snapshot. An earlier snapshot showed 97 devices, 73 stale devices, 97 unmanaged devices and 2 noncompliant devices. Both snapshots are retained and their difference is unresolved.
-- Two Windows device records were reported enabled, without MDM association and noncompliant. An application inventory entry named “PowerBI to Word” referenced UpSlide. Device ownership, application permissions and other relevant context were not assessed.
+- Two Windows device records were reported enabled, without MDM association and noncompliant. An application inventory entry named “PowerBI to Word” referenced the vendor. Device ownership, application permissions and other relevant context were not assessed.
 
 ### Overall conclusion
 
@@ -49,7 +49,7 @@ The [Investigation Findings](investigation-findings.md) contains the technical a
 | Post-graduation access | Different SSO and webmail outcomes, the later enabled Entra account status and the earlier POP3 handoff report warrant a review of service-specific lifecycle dependencies. Cause and retention requirements are unknown. |
 | Effective permissions | The inspected account and PIM views did not show assigned Entra directory roles or active/eligible PIM roles. A separate tenant Properties statement about Azure access management remains unexplained. No broad Azure authority is established. |
 | Device inventory | Two screenshots show different device totals. Two Windows device records were reported enabled, without MDM association and noncompliant. Definitions, ownership and management context are unavailable. |
-| Application governance | The “PowerBI to Word” inventory entry was observed. Its ownership, permissions, consent, credentials and activity were not assessed. |
+| Application governance | The third-party document-integration application inventory entry was observed. Its ownership, permissions, consent, credentials and activity were not assessed. |
 | Configuration coverage | Authentication and cross-tenant settings could not be fully reviewed from the available account context. |
 
 ## Recommendations for a properly authorised review
