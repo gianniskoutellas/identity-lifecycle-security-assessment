@@ -2,6 +2,8 @@
 
 **Independent educational portfolio case study | Microsoft Entra ID | IAM governance**
 
+**Status:** Finalised documentation deliverable | Last reviewed: 25 December 2026
+
 ## Executive summary
 
 This retrospective case study examines a reported difference between student-facing SSO access and continued university webmail access after formal degree conferral. A later Microsoft Entra portal screenshot displayed the associated directory account as enabled.
