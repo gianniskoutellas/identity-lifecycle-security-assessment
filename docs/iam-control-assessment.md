@@ -2,7 +2,7 @@
 
 ## Assessment basis
 
-This assessment considers the observations in the [Evidence Register](evidence-register.md) and the technical analysis in [Investigation Findings](investigation-findings.md). It is not a formal audit or compliance rating.
+This assessment considers the observations in the [Evidence Register](evidence-register.md) and the technical analysis in [Case Study Report](case-study-report.md). It is not a formal audit or compliance rating.
 
 The inspection was self-initiated and was not institutionally authorised. The supplied Entra review was read-only. The original environment is not an active testing target.
 
