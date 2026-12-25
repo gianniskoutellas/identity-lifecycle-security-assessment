@@ -1,50 +1,58 @@
-# Identity Lifecycle and Access Governance
+# Post-Graduation Digital Identity Persistence and Cloud Access Governance
 
-**Independent educational portfolio case study | Microsoft Entra ID | IAM governance**
-
-**Status:** Finalised documentation deliverable | Last reviewed: 25 December 2026
+**Independent educational case study | University-associated Microsoft cloud environment | December 2026**
 
 ## Executive summary
 
-This retrospective case study examines a reported difference between student-facing SSO access and continued university webmail access after formal degree conferral, alongside the associated Microsoft Entra identity state. The student SSO account was reportedly deactivated in June 2026. A later SSO login attempt returned an account-not-found response, while the account holder reported that university webmail continued to accept the same credentials and remained functional. A Microsoft Entra portal screenshot supplied on 24 December 2026 displayed the associated directory account as enabled. The assessment does not establish the university's identity architecture, service dependencies or root cause.
+This investigation began after the University of Piraeus formally awarded the account holder's MSc in June 2026. The university requested the return of the student ID and deactivated the student Single Sign-On (SSO) account a few days later. University webmail nevertheless remained accessible using the same university credentials.
 
-## Authoritative tenant inventory
+The account holder then found that the retained university email address could still be used to register for student benefits and services. This prompted a further question: what other university-associated digital services remained accessible? A subsequent attempt to sign in to the Azure portal using the university email credentials led to the discovery of an accessible Microsoft cloud environment associated with a university tenant. The account holder then conducted a limited, read-only inspection of the portal views available to that account and documented observations with screenshots.
 
-The sole inventory snapshot used is UNI-023, transcribed from the 24 December 2026 portal screenshot: **153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application.** These are point-in-time portal values, not independently verified tenant-wide measurements. Earlier inventory figures are excluded.
+The case study examines the relationship between post-graduation identity lifecycle, service-specific access and the governance characteristics visible in the accessible Microsoft environment. It does not claim that the university's entire tenant was accessible, that the account had administrative privileges or that a security vulnerability or control failure was established.
 
-## Project work
+## The investigation at a glance
 
-The project reconstructs the reported chronology, reviews supplied read-only Entra portal screenshots, records evidence provenance and limitations, assesses IAM control objectives, identifies conditional risk scenarios and maps relevant themes to NIST, NIS2 and GDPR.
+1. **Change in student status:** MSc academic requirements were completed in February 2026. The formal degree award took place in June 2026. The student ID was returned and SSO was deactivated a few days later.
+2. **Retained access:** University webmail remained functional. The account holder also used the university email address to register for student benefits and services.
+3. **Cloud discovery:** Signing in to the Azure portal with the university email credentials revealed an accessible university-associated Microsoft cloud environment.
+4. **Read-only review:** The account holder inspected available portal views and recorded observations concerning account state, directory roles, privileged access, Azure resource access, tenant configuration, devices and enterprise applications.
 
-The academic requirements for the MSc were completed and the thesis grade and completion document were received in February 2026. The formal degree award took place in June 2026. The university requested return of the student ID and deactivated the student SSO account at that time. A later SSO account-not-found response and continued webmail access are documented as separate service outcomes.
+## Research question
 
-## Principal observations
+**What happens to a university-associated digital identity and its access to institutional cloud services after formal student status ends, and what can an examination of the remaining accessible Microsoft cloud environment reveal about identity lifecycle management and access governance?**
 
-- The student SSO account was reportedly deactivated at formal degree award. A later SSO login attempt returned an account-not-found response, while the account holder reported continued access to university webmail using the same credentials. A later Entra screenshot displayed the associated directory account as enabled. The cause of the different service outcomes is unknown.
-- A later account profile screenshot displayed an enabled Member account with no listed group memberships, application assignments or assigned Entra directory roles.
-- The inspected PIM views displayed no active or eligible Entra role assignments. A licensing notice limits what can be concluded from those views.
-- The Microsoft Entra Properties page showed the **“Access management for Azure resources” setting as No**. Microsoft documents this as a per-user Global Administrator elevation switch: setting it to No removes the User Access Administrator assignment created through that switch. The selected Azure subscription view displayed no visible subscriptions and returned no role assignments for the selected subscription. These observations do not enumerate other direct, inherited or separately assigned Azure RBAC permissions.
-- Two tenant inventory screenshots displayed different device totals. The discrepancy remains unexplained.
-- A third-party document-integration application entry was visible, but its ownership and permissions were not assessed.
+## Selected tenant observations
 
-## Documentation
+The sole tenant inventory snapshot used is UNI-023, transcribed from a portal screenshot supplied on 24 December 2026: **153 users, 18 groups, 98 devices, 74 stale devices, 98 unmanaged devices, 2 noncompliant devices and one application.** These are point-in-time portal values, not independently verified tenant-wide measurements.
+
+Other reviewed views displayed an enabled Member account, no listed group memberships, application assignments or assigned Entra directory roles, and no active or eligible Entra role assignments in the inspected PIM views. A licensing notice limited what could be concluded from PIM. The Microsoft Entra Properties page displayed the per-user “Access management for Azure resources” setting as No. The selected Azure subscription view did not show visible subscriptions or role assignments for the selected subscription. These observations do not establish the complete effective permission set or the security posture of the entire tenant.
+
+## Project deliverables
 
 | Document | Purpose |
 |---|---|
-| [Case Study Report](docs/case-study-report.md) | Consolidated question, chronology, findings and conclusions |
-| [Evidence Register](docs/evidence-register.md) | Evidence IDs, provenance, classification and limitations |
-| [IAM Control Assessment](docs/iam-control-assessment.md) | Evidence-based assessment of selected control objectives |
-| [Risk Register](docs/risk-register.md) | Conditional organisational risk scenarios and review priorities |
+| [Case Study Report](docs/case-study-report.md) | Origin, discovery sequence, investigation, findings and conclusions |
+| [Evidence Register](docs/evidence-register.md) | Evidence IDs, provenance, observations and limitations |
+| [IAM Control Assessment](docs/iam-control-assessment.md) | Evidence-based assessment of selected IAM control objectives |
+| [Risk Register](docs/risk-register.md) | Conditional organisational risk scenarios for an authorised review |
 | [Regulatory and Standards Mapping](docs/regulatory-and-standards-mapping.md) | Thematic NIST, NIS2 and GDPR references |
-| [Methodology and Limitations](docs/methodology-and-limitations.md) | Scope, method, exclusions and evidence constraints |
+| [Methodology and Limitations](docs/methodology-and-limitations.md) | Scope, evidence handling, exclusions and limitations |
 | [Evidence Workflow](docs/diagrams/assessment-evidence-flow.md) | Analytical workflow |
-| [Identity Lifecycle Diagram](docs/diagrams/identity-lifecycle-observation.md) | Reported sequence and unresolved relationships |
-| [Technical and Regulatory References](references/technical-references.md) | Primary Microsoft, NIST, EU and Greek legal sources |
+| [Investigation Timeline](docs/diagrams/identity-lifecycle-observation.md) | Post-graduation events and cloud discovery sequence |
+| [Technical and Regulatory References](references/technical-references.md) | Microsoft, NIST, EU and Greek legal sources |
+
+## Scope and limitations
+
+This is an independent, self-initiated educational investigation. It was not commissioned, authorised or endorsed by the university. The portal inspection described here was read-only; no settings or permissions were changed. No further interaction with the original environment is planned.
+
+The repository does not include the original screenshots, tenant exports, sign-in logs, device policy records or application permission records. Evidence entries are retrospective statements and screenshot transcriptions. They are not independent reproductions or a complete tenant audit.
+
+The available evidence does not establish the university's identity architecture, the reason webmail remained available, the formal eligibility rules for student benefits, the complete effective permissions of the account or the cause of the observed service outcomes. It does not establish a confirmed vulnerability, compromise, excessive privilege, institutional control failure, GDPR infringement or NIS2 noncompliance.
 
 ## Capabilities demonstrated
 
 - Identity lifecycle and access-governance analysis.
-- Interpretation of selected Microsoft Entra ID portal views.
+- Interpretation of selected Microsoft Entra and Azure portal views.
 - Evidence classification, provenance tracking and limitation writing.
 - Distinguishing Entra directory roles, Azure RBAC and application permissions.
 - IAM control-objective assessment and conditional risk identification.
@@ -52,15 +60,5 @@ The academic requirements for the MSc were completed and the thesis grade and co
 - Technical reporting.
 
 These are analytical capabilities demonstrated through independent educational work. They are not claims of professional implementation, audit, penetration-testing or regulatory-compliance experience.
-
-This is a documentation-only case study. It does not contain a software application or automated test suite.
-
-## Scope and limitations
-
-The inspection was self-initiated and was not authorised, commissioned or endorsed by the university. The supplied portal review was read-only. No settings were changed and no further interaction with the original environment is planned.
-
-Original screenshots, tenant exports, sign-in logs, device policy records and application permission records are not included. Account, tenant and object identifiers and personal data are excluded. 
-
-The available evidence does not establish a confirmed vulnerability, compromise, excessive privilege, formal control failure, GDPR infringement or NIS2 noncompliance.
 
 **Repository:** Independent work. No institutional affiliation or endorsement is claimed.
