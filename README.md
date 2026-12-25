@@ -61,7 +61,7 @@ This is a documentation-only case study. It does not contain a software applicat
 
 The inspection was self-initiated and was not authorised, commissioned or endorsed by the university. The supplied portal review was read-only. No settings were changed and no further interaction with the original environment is planned.
 
-Original screenshots, tenant exports, sign-in logs, device policy records and application permission records are not included. Account, tenant and object identifiers and personal data are excluded. The separate mail-service investigation is outside this project's scope.
+Original screenshots, tenant exports, sign-in logs, device policy records and application permission records are not included. Account, tenant and object identifiers and personal data are excluded. 
 
 The available evidence does not establish a confirmed vulnerability, compromise, excessive privilege, formal control failure, GDPR infringement or NIS2 noncompliance.
 
