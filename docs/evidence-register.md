@@ -11,10 +11,7 @@ The repository has not independently reproduced the original tests. The evidence
 ### Classification
 
 - **Recorded Observation:** A source reports that an event or state was observed, or a supplied screenshot displays a value or status. The label records the observation in this register; it does not mean the underlying event was independently reproduced or the source artefact is available in this repository.
-- **Potential Security Issue:** An observation that may indicate a weakness but requires further evidence. This is a review flag, not a confirmed vulnerability or control failure.
 - **Unverified Hypothesis:** A possible explanation that has not been established and must not be presented as a finding.
-- **Not Reproducible:** A test that was attempted but could not be reproduced under documented conditions. This does not establish that the reported result was false.
-- **Lab Result:** Reserved for results from a separately documented lab exercise. No lab results are included in this retrospective case study.
 - **Scope History:** An operational event recorded for transparency. It is not a security finding.
 
 ### Provenance labels
@@ -52,6 +49,7 @@ The classification **Recorded Observation** is deliberately source-neutral. The 
 | UNI-015 | Webmail functionality | Legacy webmail account and message-management functions were reportedly visible. | Recorded Observation | Handoff summary; original screenshots unavailable | Visibility of these functions does not establish that settings were changed or that a filter operated. |
 | UNI-016 | Webmail functionality | A legacy webmail retrieval function was observed and distinguished from automatic forwarding. | Recorded Observation | Handoff summary; original screenshots unavailable | The exact configuration and behaviour were not independently tested or preserved. Do not infer that forwarding was configured. |
 | UNI-017 | Entra ID applications | A third-party document-integration application entry was reportedly visible in the application inventory. | Recorded Observation | Handoff summary; identifying tenant-specific details intentionally omitted | Application permissions, credentials, owners, consent grants, sign-in activity and configuration were not assessed. Visibility of the entry does not establish access to its secrets or privileged permissions. |
+| UNI-018 | Scope history | A resource-deletion operation was attempted but did not complete successfully. No successful deletion was established. | Scope History | Investigation handoff summary; raw response unavailable | Recorded for transparency only. The resource and operation details are intentionally omitted. This is not a security finding and no change to the environment was established. |
 
 ## 4. Additional portal observations supplied on 24 December 2026
 
