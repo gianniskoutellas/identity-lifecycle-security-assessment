@@ -8,7 +8,7 @@ This document defines the scope, method and evidence limitations of the retrospe
 
 The material reviewed consists of:
 - Investigation handoffs dated 19 and 23 December 2026.
-- User clarifications about academic completion, formal degree award, SSO and webmail access.
+- User-confirmed chronology concerning academic completion, formal degree award and student SSO deactivation.
 - Microsoft Entra portal screenshots supplied on 24 December 2026.
 - A user-supplied enterprise application inventory row.
 - Technical and governance references used to interpret the observations.
@@ -18,7 +18,7 @@ The inspection was self-initiated and was not institutionally authorised. The su
 ## Out of scope
 
 The project does not include:
-- Access to other users' accounts, mailboxes or data.
+- Access to other users' accounts or data.
 - Password reset, account recovery or further authentication attempts.
 - Scanning, exploitation, privilege escalation or configuration changes.
 - Access to secrets, tokens, private credentials or sign-in records.
@@ -41,7 +41,7 @@ A screenshot transcription records what a portal displayed at a point in time. I
 
 The repository does not contain original screenshots, raw protocol transcripts, original message headers, raw connectivity test outputs, tenant exports, sign-in logs, device policy records or application permission records. Evidence records are retrospective summaries and must not be described as independently reproduced unless the underlying artefact is later added and reviewed.
 
-Nonessential mail-server fingerprints, endpoint and port details, mail-client configuration and named third-party application/vendor details have been excluded from the public case study. Account and tenant identifiers, application/object identifiers, credentials and other people's personal data are not included.
+Account, tenant and object identifiers, credentials and other people's personal data are not included. The separate mail-service investigation is outside the scope of this case study.
 
 ## Interpretation boundaries
 
@@ -58,12 +58,11 @@ The analysis does not infer:
 ## Known limitations
 
 - The exact dates of the June administrative actions and later SSO response are not preserved.
-- The university's formal student-status, mailbox retention and identity lifecycle policies were not supplied.
-- The identity stores and authentication mechanisms used by SSO and webmail are unknown.
-- The earlier handoff's POP3 authentication result cannot be independently checked because its raw transcript is unavailable.
+- The university's formal student-status and identity lifecycle policies were not supplied.
+- The identity architecture and account lifecycle dependencies are unknown.
 - The PIM views displayed a licensing notice; the portal screenshots do not prove that every possible role assignment or permission source was enumerated.
 - The selected Azure subscription view does not establish permissions at every possible scope.
-- Device metric definitions, thresholds, ownership and policy context were not available.
+- Device metric definitions, thresholds, ownership and policy context were not available. UNI-023 is the sole inventory snapshot used; earlier figures are excluded.
 - Application ownership, API permissions, consent grants, credentials and activity were not reviewed.
 - Authentication methods, recommendations and cross-tenant settings were inaccessible or unreadable from the inspected account context.
 
