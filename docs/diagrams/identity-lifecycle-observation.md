@@ -4,10 +4,11 @@ This diagram presents the reported post-graduation sequence and the later Entra 
 
 ```mermaid
 flowchart TD
-    A["Graduation and student status ends"] --> B["SSO / portal returns account-not-found response"]
+    A["MSc academic requirements completed; completion document received (Feb 2026)"] --> A2["Formal degree award; student ID returned and student SSO deactivated (Jun 2026)"]
+    A2 --> B["Later SSO login returns account-not-found (about one month after conferral)"]
     B --> C["Webmail remains accessible"]
     C --> D["Webmail continues accepting the same credentials"]
-    A --> E["Approximately one month after degree conferral"]
+    A2 --> E["Later read-only Entra portal review (Dec 2026)"]
     E --> F["Entra account displayed as enabled"]
     D --> G["Cross-service deprovisioning discrepancy"]
     F --> G
@@ -18,8 +19,8 @@ flowchart TD
 ## Interpretation
 
 - Student-facing SSO/portal access termination and continued webmail access are user-reported outcomes.
-- The later Entra account status is based on a supplied read-only portal screenshot showing the account as enabled.
+- The later Entra account status is based on a supplied read-only portal screenshot showing the account as enabled. The tenant Properties page showed the “Access management for Azure resources” setting as disabled.
 - These observations support a difference in access and account states across the services examined. They do not establish the university's formal retention requirements, internal identity architecture or root cause.
-- An enabled Entra account does not establish access to Azure subscriptions or resources. The reviewed evidence did not establish unrestricted Azure resource access.
+- An enabled Entra account does not establish access to Azure subscriptions or resources. The access-management setting was displayed as disabled, but the reviewed evidence does not enumerate every Azure RBAC scope or permission source.
 - An earlier handoff separately reports successful POP3 authentication after the SSO account-not-found response. The raw transcript is unavailable, and the identity relationship between the services remains unknown.
 - No further authentication attempts against the original environment are part of this project.
