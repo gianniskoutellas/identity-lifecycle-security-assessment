@@ -22,7 +22,7 @@ The repository does not contain the original screenshots or tenant exports. The 
 | UNI-034 | Student-benefit registration | The account holder reports using the retained university email address to register for student benefits and services that accepted the address. | User-reported event | Account holder statement, 25 December 2026 | The individual benefit providers, eligibility terms, verification methods and registration records were not assessed. This records the account holder's use of the email address, not a determination that the registrations complied with provider terms. |
 | UNI-035 | Azure portal discovery | The account holder reports signing in to the Azure portal using the university email credentials and finding an accessible Microsoft cloud environment associated with a university tenant. This discovery prompted the subsequent read-only portal review. | User-reported event | Account holder statement, 25 December 2026; subsequent portal observations are recorded separately below | The repository does not include the original sign-in capture or tenant identifier. Portal access alone does not establish access to Azure subscriptions, resources or administrative functions. |
 
-## 4. Microsoft portal observations supplied on 24 December 2026
+## 4. Microsoft portal observations supplied on 24 and 25 December 2026
 
 | ID | Area | Observation | Classification | Provenance / verification | Evidential limitation |
 |---|---|---|---|---|---|
@@ -39,11 +39,12 @@ The repository does not contain the original screenshots or tenant exports. The 
 | UNI-029 | Enterprise application inventory | A user-supplied inventory row identified a third-party document-integration application. The application name, vendor, creation date and object identifiers are omitted. | User-supplied inventory entry | Table entry supplied 24 Dec 2026 | The entry does not establish publisher verification, ownership, permissions, consent grants, credentials, assignments, sign-in activity or current business use. |
 | UNI-030 | Authorisation context | The inspection was self-initiated and was not institutionally authorised. | User-reported event | Account holder statement, 25 December 2026 | No institutional authorisation was provided. The described portal review was read-only. |
 | UNI-031 | Azure access-management setting | The Microsoft Entra Properties page showed the “Access management for Azure resources” setting as No. | Portal screenshot transcription | Tenant Properties screenshot supplied 24 Dec 2026; setting state clarified by account holder on 25 Dec 2026 | This records the displayed setting state. It does not establish the complete set of Azure RBAC assignments or permissions at every scope, nor does it prove the absence of other permission paths. |
+| UNI-036 | Corroborating tenant inventory snapshot | A second set of portal screenshots displayed 153 users, 18 groups, one application and 98 devices. The Devices overview displayed 74 stale devices, 98 unmanaged devices and 2 noncompliant devices. The tenant overview displayed Microsoft Entra ID Basic for EDU. | Portal screenshot transcription | Four screenshots supplied 25 Dec 2026: tenant overview, Devices overview, All groups and All users | The displayed figures match the corresponding counts in UNI-023. The Devices page warns that some figures may not reflect all recent changes. These are portal-reported point-in-time values, not independently verified tenant-wide measurements. The screenshots also expose personal information and are not included in the public repository. |
 
 ## 5. Evidence handling and limitations
 
 - These records are retrospective user statements and screenshot transcriptions, not independently reproduced tests.
-- UNI-023 is the sole tenant inventory snapshot used by this assessment. No claim about a discrepancy between separate inventory snapshots is retained.
+- UNI-023 records the 24 December tenant inventory snapshot. UNI-036 records a second screenshot set supplied on 25 December with matching headline inventory counts. The two sets are retained as separate observations rather than merged into a single dated snapshot.
 - Do not infer effective permissions beyond the specific account and portal views recorded.
 - Do not conflate Entra directory roles, Azure RBAC, application permissions or device status categories.
 - Do not infer compromise or control failure from stale, unmanaged or noncompliant device labels.
