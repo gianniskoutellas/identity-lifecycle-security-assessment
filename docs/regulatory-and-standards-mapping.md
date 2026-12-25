@@ -20,7 +20,7 @@ CSF categories organise the discussion. They are not a certification or maturity
 
 ## NIST SP 800-53 Rev. 5
 
-The following controls are useful reference points. The current NIST catalogue is SP 800-53 Release 5.2.0 (published 27 August 2025). They are not asserted as a selected baseline for the university.
+The following controls are useful reference points. The current NIST catalogue is SP 800-53 Release 5.2.0 (published 27 August 2025). They are not asserted as a selected baseline for the university. The listed control identifiers and their current statements should be checked against the NIST Cybersecurity and Privacy Reference Tool when the work is reused.
 
 | Control | Relevance |
 |---|---|
@@ -41,7 +41,7 @@ The cited control identifiers should be read with their control statements and a
 | Case topic | Relevant NIST SP 800-53 controls | Evidence references | Interpretation boundary |
 |---|---|---|---|
 | Student identity lifecycle across SSO, webmail and reported legacy mail access | AC-2, IA-2, IA-5 | UNI-002, UNI-003, UNI-019, UNI-032, UNI-033 | AC-2 is the more direct account-lifecycle reference. IA-5 may be relevant where service-specific authenticators or credentials are involved. PS-4 is not treated as a direct student-status control mapping. The observations do not establish the applicable retention rule or a failed lifecycle process. |
-| Role visibility and Azure RBAC review limitations | AC-2, AC-3, AC-6 | UNI-005, UNI-019 to UNI-022, UNI-031 | The inspected views do not establish the complete effective permission set. |
+| Role visibility and Azure RBAC review limitations | AC-2, AC-3, AC-6 | UNI-005, UNI-019 to UNI-022, UNI-031 | Microsoft documents this switch as a per-user Global Administrator elevation path: setting it to Yes assigns User Access Administrator at Azure RBAC root scope (/), while setting it to No removes that elevation assignment. The supplied screenshot showed No. This does not exclude other direct, inherited or separately assigned Azure RBAC permissions. |
 | Device inventory and lifecycle | CM-8, AC-2 | UNI-006, UNI-007, UNI-023 | The two snapshots and device labels require context; they do not establish compromise or control failure. |
 | Enterprise application inventory | AC-2, AC-3, AC-6, SA-9 where applicable | UNI-017, UNI-029 | The inventory entry does not establish ownership, permissions or external-service risk. |
 | Identity event reconstruction | AU-2 | Evidence limitations across the register | Missing source logs from this portfolio are an evidence limitation, not proof that institutional logging is absent. |
@@ -70,6 +70,12 @@ Greek Law 5160/2024 transposes NIS2 into Greek law. The project does not establi
 | Article 32, security of processing | Appropriate technical and organisational security measures. | The observations do not establish an Article 32 deficiency. |
 
 The project does not determine controller or processor roles for a specific activity, establish a personal data breach or conclude that GDPR was infringed.
+
+## Microsoft technical references
+
+- Microsoft Learn, [Elevate access to manage all Azure subscriptions and management groups](https://learn.microsoft.com/en-us/azure/role-based-access-control/elevate-access-global-admin). The setting is per-user; enabling it as a Global Administrator assigns User Access Administrator at root scope (`/`), while setting it to No removes that elevation assignment. This explains the meaning of the observed toggle only; it does not establish other role assignments.
+- Microsoft Learn, [Microsoft Entra licensing](https://learn.microsoft.com/en-us/entra/fundamentals/licensing). Microsoft documents the licensing requirements for PIM, including Microsoft Entra ID P2 or Microsoft Entra ID Governance. The licensing notice in the supplied portal screenshot is recorded as an observation, not an independent tenant licensing audit.
+- Microsoft Learn, [Azure roles, Microsoft Entra roles, and classic subscription administrator roles](https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles). Azure RBAC and Microsoft Entra directory role assignments are separate authorization systems by default.
 
 ## References
 
