@@ -6,9 +6,7 @@
 
 ## Executive summary
 
-This retrospective case study examines a reported difference between student-facing SSO access and continued university webmail access after formal degree conferral. A later Microsoft Entra portal screenshot displayed the associated directory account as enabled.
-
-The evidence raises a question about service-specific identity lifecycle dependencies. It does not establish the university's identity architecture, retention requirements, root cause or a failed institutional control.
+This retrospective case study examines identity lifecycle and access governance observations relating to a former university student account and the associated Microsoft Entra environment. The student SSO account was reportedly deactivated at formal degree award in June 2026. A later SSO login attempt returned an account-not-found response. A Microsoft Entra portal screenshot supplied on 24 December 2026 displayed the associated directory account as enabled. The assessment does not establish the university's identity architecture or root cause.
 
 ## Authoritative tenant inventory
 
