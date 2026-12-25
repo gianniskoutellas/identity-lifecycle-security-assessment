@@ -30,7 +30,7 @@ The provenance field identifies the source type, including:
 - Configuration note.
 - Local archive report.
 
-Other classifications identify a potential issue, an unverified hypothesis, a not-reproducible test, a lab result or scope history. No lab results are included in this case study.
+The other classifications currently used in this register are **Unverified Hypothesis** and **Scope History**. The register does not contain lab results or a separate not-reproducible test classification. If future lab work is added, it must use separate LAB identifiers and remain distinct from observations about the original environment.
 
 ## Interpretation safeguards
 
